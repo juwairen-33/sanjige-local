@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三纪阁 · 本地版 — 倪海厦人纪/天纪判语库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>三纪阁 <span class="sub">本地版</span></h1>
+    <p class="tagline">倪海厦《人纪》《天纪》判语库 — 每一句都可回放验证</p>
+  </div>
+  <div class="stats" id="stats"></div>
+  <a href="http://127.0.0.1:8768" style="font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:6px;padding:4px 10px">起盘 →</a>
+  <button id="themeBtn" class="icon-btn" title="切换宣纸/夜读主题">◐</button>
+</header>
+<div class="layout">
+  <aside id="sidebar"></aside>
+  <main>
+    <div class="toolbar">
+      <div class="tabs">
+        <button data-mode="system" class="tab active">体系浏览</button>
+        <button data-mode="follow" class="tab">集跟读</button>
+      </div>
+      <input id="search" type="search" placeholder="搜索判语 / 条文 / 穴位 / 星曜 / 卦名…">
+      <span id="scopeLabel" class="scope-label"></span>
+    </div>
+    <div id="content"><div class="loading">正在载入语料…</div></div>
+  </main>
+</div>
+<footer>语料 CC BY-NC-SA 4.0 · 仅供个人学习，不构成任何医疗或命理决策建议 · 视频源：B 站「倪海厦-自学中医」合集（点击回放直达原视频那一秒）</footer>
+<script src="app.js"></script>
+</body>
+</html>
